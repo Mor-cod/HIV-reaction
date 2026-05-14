@@ -1,0 +1,4 @@
+ord-schema
+pandas
+rdkit
+tqdm

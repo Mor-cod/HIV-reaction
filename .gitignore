@@ -1,0 +1,17 @@
+.venv/
+.tmp/
+__pycache__/
+*.py[cod]
+
+# Local ORD checkout and generated extraction outputs
+ord-data/
+hypervalent_iodine_reactions_ord.csv
+summary_report.txt
+extraction.log
+full_run_stdout.log
+full_run_stderr.log
+
+# Editor/system files
+.vscode/
+.DS_Store
+Thumbs.db
